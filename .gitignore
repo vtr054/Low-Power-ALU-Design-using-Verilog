@@ -1,0 +1,43 @@
+# =============================================================================
+# Git Ignore Configuration for VLSI / FPGA Projects
+# =============================================================================
+
+# Vivado Temp and Build Directories
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+*.dir
+*.vdi
+*.wxml
+*.ini
+xsim.dir/
+webtalk*/
+
+# Vivado Project Files (Optional to ignore, usually ignored if IP blocks are used,
+# but we keep the main user RTL/constraints)
+# *.runs/
+# *.srcs/
+# *.gen/
+# *.ip_user_files/
+
+# ModelSim / Questasim Simulation Output
+work/
+msim_trans/
+*.wlf
+transcript
+*.mpf
+*.ini
+
+# General Simulation Artifacts
+*.out
+*.vvp
+*.sim
+*.vcd
+alu_sim
+
+# OS Specific
+Thumbs.db
+.DS_Store
+Desktop.ini
